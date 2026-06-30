@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>UITemplate4AUTOSARDictionary</class>
+ <widget class="QDialog" name="UITemplate4AUTOSARDictionary">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>850</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AUTOSARDictionary</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>images/AUTOSARDictionary.jpg</normaloff>images/AUTOSARDictionary.jpg</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font: 10pt &quot;微软雅黑&quot;;</string>
+  </property>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>

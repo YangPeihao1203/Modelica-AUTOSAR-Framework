@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>images/AUTOSARAdaptive.jpg</file>
+        <file>images/AUTOSARDictionary.jpg</file>
+        <file>images/C.jpg</file>
+        <file>images/code.jpg</file>
+        <file>images/Configuration.jpg</file>
+        <file>images/GenerateCode.jpg</file>
+        <file>images/GeneratedProtectedModel.jpg</file>
+        <file>images/GPMFSMB.jpg</file>
+        <file>images/Hardware.jpg</file>
+        <file>images/help.jpg</file>
+        <file>images/IndividualElement.jpg</file>
+        <file>images/interface.jpg</file>
+        <file>images/OpenObject.jpg</file>
+        <file>images/qs.jpg</file>
+        <file>images/QuickStart.jpg</file>
+        <file>images/RemoveHighlighting.jpg</file>
+        <file>images/ReportOptions.jpg</file>
+        <file>images/settings.jpg</file>
+        <file>images/Share.jpg</file>
+        <file>images/sim.jpg</file>
+        <file>images/tips.jpg</file>
+        <file>images/tips2.jpg</file>
+        <file>images/ViewCode.jpg</file>
+    </qresource>
+</RCC>

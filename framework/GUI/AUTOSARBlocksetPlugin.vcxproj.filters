@@ -1,0 +1,841 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{71ED8ED8-ACB9-4CE9-BBE1-E00B30144E11}</UniqueIdentifier>
+      <Extensions>moc;h;cpp</Extensions>
+      <SourceControlFiles>False</SourceControlFiles>
+    </Filter>
+    <Filter Include="Header Files\Builders">
+      <UniqueIdentifier>{43549a48-c4b0-4787-9ae7-d3ca10e27a53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Builders">
+      <UniqueIdentifier>{81c52d2e-bcbd-47b0-956e-b05662ed2e5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Utils">
+      <UniqueIdentifier>{975296a2-1be5-41e0-a646-319bc5cc8551}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows">
+      <UniqueIdentifier>{8f4689e8-f014-48d4-8e76-9422c507077b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows">
+      <UniqueIdentifier>{dbd5c0c8-fbbe-4a2d-a3fb-4c64958ac31d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+      <ParseFiles>true</ParseFiles>
+    </Filter>
+    <Filter Include="Header Files\Factories">
+      <UniqueIdentifier>{9a35c499-63f1-4bc4-a611-d848b7241b86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Factories">
+      <UniqueIdentifier>{a0a07ca1-b326-41e2-9385-b0cae8191735}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Bean">
+      <UniqueIdentifier>{a330b165-f086-43fc-9fc8-dc0ec3143505}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Bean">
+      <UniqueIdentifier>{cb353910-a31d-40ca-95d4-5d863167c15e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARDictionary">
+      <UniqueIdentifier>{055793da-74d6-4a6f-b8a6-07e9e1d48f4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARDictionary">
+      <UniqueIdentifier>{95e6f3dd-50eb-4088-8d53-e90d22bc8d40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARDictionary\Pages">
+      <UniqueIdentifier>{ff2189b6-a61e-45a3-8427-aea0e1012c7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARDictionary\Pages">
+      <UniqueIdentifier>{800c4a97-b9d4-4084-b416-df223ab61446}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARDictionary\AddDialogs">
+      <UniqueIdentifier>{e92c145f-8a4a-46d8-be07-b7cd78d06712}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARDictionary\AddDialogs">
+      <UniqueIdentifier>{cc711add-d874-4739-8454-2131b12f33bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Form Files\AUTOSARDictionary">
+      <UniqueIdentifier>{84758d03-93f1-4506-a6b9-d28660bea753}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Form Files\AUTOSARDictionary\Pages">
+      <UniqueIdentifier>{e8d7dd12-ce4b-44fe-a041-76efa244f536}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Form Files\AUTOSARDictionary\AddDialogs">
+      <UniqueIdentifier>{9bed7aec-01a0-47a5-aeb7-99ad8464afbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARDictionary\Models">
+      <UniqueIdentifier>{08c50bff-4417-4f62-a173-e4b2f04ca025}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARDictionary\Models">
+      <UniqueIdentifier>{034392e5-e2de-4b53-bbed-308a9ab1a231}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARDictionary\Delegates">
+      <UniqueIdentifier>{c5235b17-e709-4014-b285-0297367be85c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARDictionary\Delegates">
+      <UniqueIdentifier>{df2351b4-db03-4028-a84f-f4c384e2d15f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Utils">
+      <UniqueIdentifier>{00c02af2-cf92-4e96-a580-3103830ab731}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Predefination">
+      <UniqueIdentifier>{44fc8da2-22c8-40e2-beb6-0ccc63cb8422}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARMapping">
+      <UniqueIdentifier>{337cff32-bc50-4549-b44a-ce6ad14b6fe8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARMapping">
+      <UniqueIdentifier>{224f9b53-db47-4379-9db2-d55e90df03a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARMapping\Pages">
+      <UniqueIdentifier>{32a34f7c-34da-4cb3-befb-e6abcc73d641}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARMapping\Pages">
+      <UniqueIdentifier>{3b04805c-01e7-436d-b614-eb72caf3ce36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Form Files\AUTOSARMapping">
+      <UniqueIdentifier>{1f49b520-4b85-4f87-9d3f-e1b1e13fa15d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARMapping\Delegates">
+      <UniqueIdentifier>{630142d3-6b0d-4153-ba33-4fc2c860b216}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Windows\AUTOSARMapping\Models">
+      <UniqueIdentifier>{60a7b6e2-fc5d-40c9-a4a4-1366954fa2e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARMapping\Delegates">
+      <UniqueIdentifier>{5f7bc085-34ad-4719-9291-9c485bf10044}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Windows\AUTOSARMapping\Models">
+      <UniqueIdentifier>{f6a08fdf-7502-429b-b8b8-8eca3c48e4b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FunctionsExported">
+      <UniqueIdentifier>{7ae68ec5-681d-4303-8c92-7e34c76d9f0d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MyMainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CodeAdvisor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CodeFor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CodeInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GenerateCode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QuickStart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Settings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShareDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ViewCode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DictionaryAddPorts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARDictionaryDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DictionaryMediator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MappingsPropertyInspector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MediumSWC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Util4ConfigXML.cpp">
+      <Filter>Source Files\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="EditPartUnitFactory.cpp">
+      <Filter>Source Files\Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="ElementTableFactory.cpp">
+      <Filter>Source Files\Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="TipsWidgetFactory.cpp">
+      <Filter>Source Files\Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="WhiteBoardFactory.cpp">
+      <Filter>Source Files\Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARBlocksetPlugin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="acquickstart.cpp">
+      <Filter>Source Files\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARDictioanryBuilder.cpp">
+      <Filter>Source Files\Builders</Filter>
+    </ClCompile>
+    <ClCompile Include="DefaultAUTOSARDictionaryBuilder.cpp">
+      <Filter>Source Files\Builders</Filter>
+    </ClCompile>
+    <ClCompile Include="MainWindowByYang.cpp">
+      <Filter>Source Files\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="autosar.cpp">
+      <Filter>Source Files\Bean</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARDictionaryByYang.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary</Filter>
+    </ClCompile>
+    <ClCompile Include="AtomicComponentsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ComponentPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="CompuMethodsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="CSInterfacesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="DataElementsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="InterfacePage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="IRVPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ModeReceiverPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ModeSenderPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="MSInterfacesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="NVInterfacesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="NvReceiverPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="NvSenderPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="NvSenderReceiverPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ParameterInterfacesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ParameterReceiverPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ParametersPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ReceiverPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="RootPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="RunnablesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="SenderReceiverPort.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerPorts.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="SRInterfacesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="SwAddrMethodsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="TriggerInterfacesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="TriggerReceiverPortsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="XMLOptionsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="SenderReceiverPortsPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SenderPorstPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="Page.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerPortsPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AddPortsDialog.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelicaBeans.cpp">
+      <Filter>Source Files\Bean</Filter>
+    </ClCompile>
+    <ClCompile Include="MapRecordSingleton.cpp">
+      <Filter>Source Files\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="MappingsSWComponent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UUID.cpp">
+      <Filter>Source Files\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="ProxyModel.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="AddInterfacesDialog.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="AddSwAddrMethodDialog.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARMappingByYang.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARMappingBuilder.cpp">
+      <Filter>Source Files\Builders</Filter>
+    </ClCompile>
+    <ClCompile Include="DefaultAUTOSARMappingBuilder.cpp">
+      <Filter>Source Files\Builders</Filter>
+    </ClCompile>
+    <ClCompile Include="ARConstructor.cpp">
+      <Filter>Source Files\Builders</Filter>
+    </ClCompile>
+    <ClCompile Include="FunctionsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="InportsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="OutportsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ParametersMappingPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="DataStoresPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="SignalsStatesPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="DataTransfersPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="FunctionCallersPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARDictionaryDelegate.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Delegates</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARMappingsDelegate.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Delegates</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARMappingModel.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="autosar_configuration_class.cpp">
+      <Filter>Source Files\Bean</Filter>
+    </ClCompile>
+    <ClCompile Include="tinyxml2.cpp">
+      <Filter>Source Files\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils.cpp">
+      <Filter>Source Files\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARDictionaryModel.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="AUTOSARPackageBrowserDialog.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="ArrayMaker.cpp">
+      <Filter>FunctionsExported</Filter>
+    </ClCompile>
+    <ClCompile Include="autosar_signals_class.cpp">
+      <Filter>Source Files\Bean</Filter>
+    </ClCompile>
+    <ClCompile Include="Util4SignalsXML.cpp">
+      <Filter>Source Files\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="ConnectionsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARMapping\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="OperationsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="AddOperationsDialog.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="OperationPrototypePage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+    <ClCompile Include="ArgumentsPage.cpp">
+      <Filter>Source Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="MyMainWindow.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARDialog.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CodeAdvisor.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CodeFor.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CodeInterface.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="GenerateCode.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="QuickStart.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="Settings.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="ShareDialog.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="ViewCode.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="DictionaryAddPorts.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARDictionaryDlg.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="DictionaryMediator.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="MappingsPropertyInspector.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="LockerButton.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="MediumSWC.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARBlocksetPlugin.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="acquickstart.h">
+      <Filter>Header Files\Windows</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARDictionaryByYang.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary</Filter>
+    </QtMoc>
+    <QtMoc Include="RootPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="ComponentPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="Page.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="InterfacePage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="XMLOptionsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="AddPortsDialog.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARDictionaryModel.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Models</Filter>
+    </QtMoc>
+    <QtMoc Include="ReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="MappingsSWComponent.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CustomTableView.h">
+      <Filter>Header Files\Predefination</Filter>
+    </QtMoc>
+    <QtMoc Include="SenderPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="RunnablesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="IRVPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="SRInterfacesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="AddInterfacesDialog.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </QtMoc>
+    <QtMoc Include="DataElementsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="SwAddrMethodsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="AddSwAddrMethodDialog.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARMappingByYang.h">
+      <Filter>Header Files\Windows\AUTOSARMapping</Filter>
+    </QtMoc>
+    <QtMoc Include="FunctionsPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="InportsPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="OutportsPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="ParametersMappingPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="DataStoresPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="SignalsStatesPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="DataTransfersPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="FunctionCallersPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARMappingModel.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Models</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARMappingsDelegate.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Delegates</Filter>
+    </QtMoc>
+    <QtMoc Include="ProxyModel.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Models</Filter>
+    </QtMoc>
+    <QtMoc Include="AUTOSARPackageBrowserDialog.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </QtMoc>
+    <QtMoc Include="GlobalStateManager .h">
+      <Filter>Header Files\Utils</Filter>
+    </QtMoc>
+    <QtMoc Include="ConnectionsPage.h">
+      <Filter>Header Files\Windows\AUTOSARMapping\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="CSInterfacesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="OperationsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="AddOperationsDialog.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </QtMoc>
+    <QtMoc Include="ArgumentsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+    <QtMoc Include="ClientPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\batch_sim.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Resources\sim_start.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="AUTOSARBlocksetPlugin.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="MyMainWindow.ui" />
+    <QtUic Include="AUTOSARDialog.ui" />
+    <QtUic Include="CodeAdvisor.ui" />
+    <QtUic Include="CodeFor.ui" />
+    <QtUic Include="CodeInterface.ui" />
+    <QtUic Include="GenerateCode.ui" />
+    <QtUic Include="QuickStart.ui" />
+    <QtUic Include="Settings.ui" />
+    <QtUic Include="ShareDialog.ui" />
+    <QtUic Include="ViewCode.ui" />
+    <QtUic Include="DictionaryAddPorts.ui" />
+    <QtUic Include="AUTOSARDictionaryDlg.ui" />
+    <QtUic Include="MappingsSWComponent.ui" />
+    <QtUic Include="MappingsPropertyInspector.ui" />
+    <QtUic Include="AUTOSARDictionaryDlgElementProvider.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="acquickstart.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="RootPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="ComponentPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="SenderPortsPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="RunnablesPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="IRVPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="SenderReceiverPortsPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="AddInterfacesDialog.ui">
+      <Filter>Form Files\AUTOSARDictionary\AddDialogs</Filter>
+    </QtUic>
+    <QtUic Include="AddPortsDialog.ui">
+      <Filter>Form Files\AUTOSARDictionary\AddDialogs</Filter>
+    </QtUic>
+    <QtUic Include="ReceiverPortsPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="SimplePage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="RunnableEntityEventWidget.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="InterfacePage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="AddSwAddrMethodDialog.ui">
+      <Filter>Form Files\AUTOSARDictionary\AddDialogs</Filter>
+    </QtUic>
+    <QtUic Include="XMLOptions.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="XMLOptionsPage.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="Template4AUTOSARDictionary.ui">
+      <Filter>Form Files\AUTOSARDictionary</Filter>
+    </QtUic>
+    <QtUic Include="AUTOSARMappingWidget.ui">
+      <Filter>Form Files\AUTOSARMapping</Filter>
+    </QtUic>
+    <QtUic Include="AUTOSARPacakgeBrowser.ui">
+      <Filter>Form Files\AUTOSARDictionary\Pages</Filter>
+    </QtUic>
+    <QtUic Include="AddOperationsDialog.ui">
+      <Filter>Form Files\AUTOSARDictionary\AddDialogs</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\AUTOSARBlocket.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="target.xml" />
+    <Xml Include="autosar_configuration.xml">
+      <Filter>Resource Files</Filter>
+    </Xml>
+    <Xml Include="autosar_configuration_write.xml">
+      <Filter>Resource Files</Filter>
+    </Xml>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Util4ConfigXML.h">
+      <Filter>Header Files\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="WhiteBoardFactory.h">
+      <Filter>Header Files\Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="EditPartUnitFactory.h">
+      <Filter>Header Files\Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="TipsWidgetFactory.h">
+      <Filter>Header Files\Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="ElementTableFactory.h">
+      <Filter>Header Files\Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="mw_batch_sim_plugin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AUTOSARDictionaryBuilder.h">
+      <Filter>Header Files\Builders</Filter>
+    </ClInclude>
+    <ClInclude Include="DefaultAUTOSARDictionaryBuilder.h">
+      <Filter>Header Files\Builders</Filter>
+    </ClInclude>
+    <ClInclude Include="MainWindowByYang.h">
+      <Filter>Header Files\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="autosar.h">
+      <Filter>Header Files\Bean</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AtomicComponentsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ModeReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="NvReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="NvSenderPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="NvSenderReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ParameterReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="TriggerReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="MSInterfacesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="NVInterfacesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ParameterInterfacesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="TriggerInterfacesPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="CompuMethodsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ModeSenderPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="SenderReceiverPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerPortsPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ParametersPage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelicaBeans.h">
+      <Filter>Header Files\Bean</Filter>
+    </ClInclude>
+    <ClInclude Include="MapRecordSingleton.h">
+      <Filter>Header Files\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="UUID.h">
+      <Filter>Header Files\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="TableDataRow.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\AddDialogs</Filter>
+    </ClInclude>
+    <ClInclude Include="AUTOSARMappingBuilder.h">
+      <Filter>Header Files\Builders</Filter>
+    </ClInclude>
+    <ClInclude Include="DefaultAUTOSARMappingBuilder.h">
+      <Filter>Header Files\Builders</Filter>
+    </ClInclude>
+    <ClInclude Include="ARConstructor.h">
+      <Filter>Header Files\Builders</Filter>
+    </ClInclude>
+    <ClInclude Include="AUTOSARDictionaryDelegate.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Delegates</Filter>
+    </ClInclude>
+    <ClInclude Include="utils.h">
+      <Filter>Header Files\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="autosar_configuration_class.h">
+      <Filter>Header Files\Bean</Filter>
+    </ClInclude>
+    <ClInclude Include="tinyxml2.h">
+      <Filter>Header Files\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeItem.h">
+      <Filter>Header Files\Predefination</Filter>
+    </ClInclude>
+    <ClInclude Include="ArrayMaker_global.h">
+      <Filter>FunctionsExported</Filter>
+    </ClInclude>
+    <ClInclude Include="ArrayMaker.h">
+      <Filter>FunctionsExported</Filter>
+    </ClInclude>
+    <ClInclude Include="autosar_signals_class.h">
+      <Filter>Header Files\Bean</Filter>
+    </ClInclude>
+    <ClInclude Include="Util4SignalsXML.h">
+      <Filter>Header Files\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="OperationPrototypePage.h">
+      <Filter>Header Files\Windows\AUTOSARDictionary\Pages</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="AUTOSARBlocksetPlugin.rc" />
+  </ItemGroup>
+</Project>

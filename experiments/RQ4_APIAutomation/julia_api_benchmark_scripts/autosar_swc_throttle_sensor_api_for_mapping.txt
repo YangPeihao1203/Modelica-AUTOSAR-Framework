@@ -1,0 +1,217 @@
+using JuliaAutosarFunctions
+using Statistics
+model="autosar_swc_throttle_sensor"
+slMap=autosar.api.getModelicaMapping(model)
+function benchmark_api(name, f; runs=3)
+    times = Float64[]
+
+    result = nothing
+
+    for i in 1:runs
+        local t
+
+        t = @elapsed begin
+            result = f()
+        end
+
+        push!(times, t)
+
+        println("$name Run $i : $(round(t, digits=6)) s")
+    end
+
+    avg_time = mean(times)
+
+    println("$name Avg Time = $(round(avg_time, digits=6)) s\n")
+
+    return result, avg_time
+end
+
+total_time = 0.0
+
+
+slMap, t1 = benchmark_api(
+    "addSignal",
+    ()->autosar.api.getModelicaMapping(model)
+)
+
+total_time += t1
+
+
+
+
+_, t2 = benchmark_api(
+    "addSignal",
+    ()->addSignal(slMap,"autosar_swc_throttle_sensor/runnable1_subsystem/adder")
+)
+
+total_time += t2
+
+
+_, t3 = benchmark_api(
+    "getDataDefault",
+     ()->getDataDefaults(slMap,"InportsOutports","EndToEndProtectionMethod")
+)
+
+total_time += t3
+
+
+_, t4 = benchmark_api(
+    "getDataStore",
+     ()->getDataStore(slMap,"autosar_swc_throttle_sensor/dataStoreMemory")
+)
+
+total_time += t4
+
+
+_, t5 = benchmark_api(
+    "getDataTransfer",
+     ()->getDataTransfer(slMap,"irv4")
+)
+
+total_time += t5
+
+
+_, t6 = benchmark_api(
+    "getFunction",
+     ()->getFunction(slMap,"DataDictionary")
+)
+
+total_time += t6
+
+_, t7 = benchmark_api(
+    "getFunctionCaller",
+     ()->getFunctionCaller(slMap,"functionCaller1_1")
+)
+
+total_time += t7
+
+
+_, t8 = benchmark_api(
+    "getInport",
+     ()->getInport(slMap,"RPORT_DE1")
+)
+total_time += t8
+
+
+_, t9 = benchmark_api(
+    "getInternalDataPackaging",
+     ()->getInternalDataPackaging(slMap)
+)
+
+total_time += t9
+
+_, t10 = benchmark_api(
+    "getOutport",
+     ()->getOutport(slMap,"PPort_DE1")
+)
+
+total_time += t10
+
+
+_, t11 = benchmark_api(
+    "getParameter",
+     ()->getParameter(slMap,"K")
+)
+total_time += t11
+
+_, t12 = benchmark_api(
+    "getSignal",
+     ()->getSignal(slMap,"M2/Examples/autosar_swc_throttle_sensor_Example/RunnableEntity1_subsystem/subsystem_EnableSubsystem.y_")
+)
+total_time += t12
+
+
+_, t13 = benchmark_api(
+    "getState",
+     ()->getState(slMap,"autosar_swc_throttle_sensor.runnable2_subsystem","discreteTimeIntegrator")
+)
+total_time += t13
+
+_, t14 = benchmark_api(
+    "mapDataStore",
+     ()->mapDataStore(slMap,"autosar_swc_throttle_sensor/dataStoreMemory","ArTypedPerInstanceMemory","NeedsNVRAMAccess","false")
+)
+total_time += t14
+
+_, t15 = benchmark_api(
+    "setDataTransfer",
+     ()->setDataTransfer(slMap,"irv4","IRV4","Explicit")
+)
+total_time += t15
+
+_, t16 = benchmark_api(
+    "mapFunction",
+     ()->mapFunction(slMap,"DataDictionary","Runnable_Init")
+)
+total_time += t16
+
+
+_, t17 = benchmark_api(
+    "mapFunctionCaller",
+     ()->mapFunctionCaller(slMap,"functionCaller1_1","cport1","operation_csInterface1_0")
+)
+total_time += t17
+
+_, t18 = benchmark_api(
+    "mapInport",
+     ()->mapInport(slMap,"RPORT_DE1","RPORT","DE1","ExplicitReceive")
+)
+total_time += t18
+
+_, t19 = benchmark_api(
+    "mapOutport",
+     ()->mapOutport(slMap,"PPort_DE1","PPORT","DE_1","ExplicitSend")
+)
+total_time += t19
+
+_, t20 = benchmark_api(
+    "mapParameter",
+     ()->mapParameter(slMap,"K","SharedParameter")
+)
+total_time += t20
+
+_, t21 = benchmark_api(
+    "mapSignal",
+     ()->mapSignal(slMap,"M2/Examples/autosar_swc_throttle_sensor_Example/RunnableEntity1_subsystem/subsystem_EnableSubsystem.y_","StaticMemeory")
+)
+total_time += t21
+
+_, t22 = benchmark_api(
+    "mapState",
+     ()->mapState(slMap,"autosar_swc_throttle_sensor.runnable2_subsystem","discreteTimeIntegrator","ArTypedPerInstanceMemory","SwCalibrationAccess","ReadWrite")
+)
+total_time += t22
+
+_, t23 = benchmark_api(
+    "removeSignal",
+     ()->removeSignal(slMap,"M2/Examples/autosar_swc_throttle_sensor_Example/RunnableEntity1_subsystem/subsystem_EnableSubsystem.y_")
+)
+total_time += t23
+
+_, t24 = benchmark_api(
+    "setDataDefaults",
+     ()->setDataDefaults(slMap,"InportsOutports","EndToEndProtectionMethod","TransformerError")
+)
+total_time += t24
+
+_, t25 = benchmark_api(
+    "setInternalDataPackaging",
+     ()->setInternalDataPackaging(slMap,"PrivateStructure")
+)
+total_time += t25
+
+arProps=autosar.api.getAUTOSARProperties(model)
+
+_, t26 = benchmark_api(
+    "deleteUnmappedComponents",
+     ()->deleteUnmappedComponents(arProps)
+)
+total_time += t26
+
+
+
+
+avg_time=total_time/26
+
+
+println("Avg Time for api_mapping = $(round(avg_time, digits=6)) s")

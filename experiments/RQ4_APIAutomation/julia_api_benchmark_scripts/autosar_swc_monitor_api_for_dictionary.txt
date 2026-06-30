@@ -1,0 +1,112 @@
+using JuliaAutosarFunctions
+using Statistics
+
+function benchmark_api(name, f; runs=3)
+    times = Float64[]
+
+    result = nothing
+
+    for i in 1:runs
+        local t
+
+        t = @elapsed begin
+            result = f()
+        end
+
+        push!(times, t)
+
+        println("$name Run $i : $(round(t, digits=6)) s")
+    end
+
+    avg_time = mean(times)
+
+    println("$name Avg Time = $(round(avg_time, digits=6)) s\n")
+
+    return result, avg_time
+end
+
+
+model = "autosar_swc_monitor"
+
+total_time = 0.0
+
+arProps, t1 = benchmark_api(
+    "getAUTOSARProperties",
+    () -> autosar.api.getAUTOSARProperties(model)
+)
+
+total_time += t1
+
+_, t2 = benchmark_api(
+    "add DataElement",
+    () -> add(arProps,"APP_HwIO","DataElements","DE_New")
+)
+
+total_time += t2
+
+
+_,t3 = benchmark_api(
+		"addPackageableElement",
+		()->addPackageableElement(arProps,"SenderReceiverInterface","/Interfaces","Interface3","IsService",true)
+	
+)
+
+
+total_time +=t3
+
+
+
+t4=delete(arProps,"ThrCmd_Percent")
+t4+=delete(arProps,"ThrCmd_HwIO")
+t4+=delete(arProps,"Out2")
+
+total_time +=t4
+
+
+_,t5 = benchmark_api(
+		"find",
+		()->find(arProps,[],"SenderReceiverInterface","PathType","FullyQualified")
+	
+)
+
+total_time +=t5
+
+
+
+_,t6= benchmark_api(
+		"get",
+		()->JuliaAutosarFunctions.get(arProps,"APP_HwIO","DataElements")
+	
+)
+
+total_time +=t6
+
+
+
+
+_,t7= benchmark_api(
+		"set",
+		()->JuliaAutosarFunctions.set(arProps,"APP_HwIO","IsService",true)
+	
+)
+
+total_time +=t7
+
+
+ar=arxml.importer("I:\\autosar_swc_monitor.arxml")
+
+
+_,t8= benchmark_api(
+		"updateAUTOSARProperties",
+		()->updateAUTOSARProperties(ar,model)
+	
+)
+total_time +=t8
+
+
+
+
+avg_time=total_time/8
+
+
+println("Avg Time for api_dictionary = $(round(avg_time, digits=6)) s")

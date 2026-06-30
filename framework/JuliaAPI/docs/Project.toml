@@ -1,0 +1,3 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+JuliaAutosarFunctions = "91b5e226-ca0c-4d1b-a7a4-5a7f4abda332"

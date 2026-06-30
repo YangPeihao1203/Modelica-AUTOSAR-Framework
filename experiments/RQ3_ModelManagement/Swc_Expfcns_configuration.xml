@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+wumbuk自定义AUTOSAR配置元素信息，包含
+1. AUTOSAR 定义信息
+2. AUTOSAR 配置信息，即AUTOSAR的配置信息映射到哪部分的Modelica模型中
+-->
+<AUTOSAR xmlns="http://autosar_configuration.wumbuk" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar_configuration.wumbuk/r4/v1 autosar_configuration_4-3-1.xsd">
+    <AUTOSAR-Dictionary ID="dc62daa6-2692-43c3-a4e1-a8a636f99221" MODEL-NAME="Swc_Expfcns">
+        <AtomicComponents>
+            <SwcComponent ID="e9e4058c-d6b4-43be-b8d7-2a36d4fa4ac0" NAME="ASWC" KIND="Application" EXPORT-XML-FILE="$ModelName_component.arxml">
+                <Component-XML-Options Internal-Behavior-Qualified-Name="/pkg/InternalBehaviors/test_IB" Implementation-Qualified-Name="/pkg/SwcImplementations/test_IB" Package="/pkg"/>
+                <Ports>
+                    <ReceiverPorts>
+                        <ReceiverPort-Prototype ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" NAME="RPORT" INTERFACE-REF-ID="8770665f-2f14-4e79-b9e8-b2cb8eb1bb06">
+                            <ReceiverPort-Specs>
+                                <Nonqueued-Receiver-Com-Spec ELEMENT-REF-ID="35318b08-51f8-45e1-8e48-e1094dc343ec">
+                                    <Alive-Timeout>0</Alive-Timeout>
+                                    <Handle-Nerver-Received>false</Handle-Nerver-Received>
+                                    <Init-Value>
+                                        <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Receiver-Com-Spec>
+                                <Nonqueued-Receiver-Com-Spec ELEMENT-REF-ID="35318b08-51f8-45e1-8e48-e1094dc343ec">
+                                    <Alive-Timeout>0</Alive-Timeout>
+                                    <Handle-Nerver-Received>false</Handle-Nerver-Received>
+                                    <Init-Value>
+                                        <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Receiver-Com-Spec>
+                                <Nonqueued-Receiver-Com-Spec ELEMENT-REF-ID="6c0382d1-b97b-4b50-b8b3-09dfcbfdd8e8">
+                                    <Alive-Timeout>0</Alive-Timeout>
+                                    <Handle-Nerver-Received>false</Handle-Nerver-Received>
+                                    <Init-Value>
+                                        <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Receiver-Com-Spec>
+                            </ReceiverPort-Specs>
+                        </ReceiverPort-Prototype>
+                    </ReceiverPorts>
+                    <SenderPorts>
+                        <SenderPort-Prototype ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" NAME="PPORT" INTERFACE-REF-ID="605c7f55-1717-4236-8e4b-2711419ce0bb">
+                            <SenderPort-Specs>
+                                <Nonqueued-Sender-Com-Spec ELEMENT-REF-ID="799e76b9-f3ca-4ace-91c9-d962fb9b28b5">
+                                    <Init-Value>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Sender-Com-Spec>
+                                <Nonqueued-Sender-Com-Spec ELEMENT-REF-ID="58817fb2-c7b7-4976-8e6f-e2415f951351">
+                                    <Init-Value>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Sender-Com-Spec>
+                                <Nonqueued-Sender-Com-Spec ELEMENT-REF-ID="82440f61-ea83-4f3c-8115-0b745ba13197">
+                                    <Init-Value>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Sender-Com-Spec>
+                                <Nonqueued-Sender-Com-Spec ELEMENT-REF-ID="8d9e548d-84d7-4abf-b3cb-011333168ca7">
+                                    <Init-Value>
+                                        <NUMERICAL-VALUE-SPECIFICATION>
+                                            <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                            <VALUE>0</VALUE>
+                                        </NUMERICAL-VALUE-SPECIFICATION>
+                                    </Init-Value>
+                                </Nonqueued-Sender-Com-Spec>
+                            </SenderPort-Specs>
+                        </SenderPort-Prototype>
+                    </SenderPorts>
+                    <ClientPorts>
+                        <ClientPort-Prototype ID="3ad0d4b4-a412-4766-bb56-282bfa0e4ba4" NAME="cport1" INTERFACE-REF-ID="18e59e8e-7336-4533-b065-7afe62f282fa"/>
+                    </ClientPorts>
+                </Ports>
+                <Runnables>
+                    <Runnable-Entity ID="4990f72a-2f8c-4815-88d9-9c6177de4943" NAME="Runnable_Init">
+                        <Can-Be-Invoked-Concurrently>false</Can-Be-Invoked-Concurrently>
+                        <Symbol>Runanble_Init</Symbol>
+                        <Events/>
+                    </Runnable-Entity>
+                    <Runnable-Entity ID="a621d902-eb00-4569-94e8-73de910d5a8c" NAME="Runnable1">
+                        <Can-Be-Invoked-Concurrently>false</Can-Be-Invoked-Concurrently>
+                        <Symbol>Runnable1</Symbol>
+                        <Events>
+                            <Event-Prototype ID="6236a595-ab69-4924-b691-b324e4de0a15">
+                                <Event-Type>TimingEvent</Event-Type>
+                                <Event-Name>event1</Event-Name>
+                                <Period>1</Period>
+                            </Event-Prototype>
+                        </Events>
+                        <Data-Read-Access>
+                            <Variable-Access ID="9d5c0c94-8e26-4f4f-a8c1-04a6c7b02fb4">
+                                <Port-Prototype-Ref PORT-REF-ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" ELEMENT-REF-ID="35318b08-51f8-45e1-8e48-e1094dc343ec"/>
+                            </Variable-Access>
+                            <Variable-Access ID="e9f5ad81-dff0-4720-b7a8-756dc5b393a7">
+                                <Port-Prototype-Ref PORT-REF-ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" ELEMENT-REF-ID="35318b08-51f8-45e1-8e48-e1094dc343ec"/>
+                            </Variable-Access>
+                        </Data-Read-Access>
+                        <Data-Write-Access>
+                            <Variable-Access ID="8d2a0155-971c-48d1-a129-2e718593a86c">
+                                <Port-Prototype-Ref PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="799e76b9-f3ca-4ace-91c9-d962fb9b28b5"/>
+                            </Variable-Access>
+                        </Data-Write-Access>
+                        <Read-Local-Access>
+                            <Variable-Access ID="8e951da9-3031-427f-90a7-229169b33fa0">
+                                <Local-Prototype-Ref LOCAL-REF-ID="2d5e309c-9adc-4dc6-944f-251a24e21f8e"/>
+                            </Variable-Access>
+                        </Read-Local-Access>
+                        <Write-Local-Access>
+                            <Variable-Access ID="cc8fb7c3-89ff-4c7d-947e-43030f435f57">
+                                <Local-Prototype-Ref LOCAL-REF-ID="2d7aff15-bdaf-4981-89c6-f465a8c66acb"/>
+                            </Variable-Access>
+                        </Write-Local-Access>
+                    </Runnable-Entity>
+                    <Runnable-Entity ID="2cd26f03-1576-4374-98b1-168e061a2674" NAME="Runnable2">
+                        <Can-Be-Invoked-Concurrently>false</Can-Be-Invoked-Concurrently>
+                        <Symbol>Runnable2</Symbol>
+                        <Events>
+                            <Event-Prototype ID="27724291-4ff1-4790-b71f-9055423399a6">
+                                <Event-Type>TimingEvent</Event-Type>
+                                <Event-Name>event2</Event-Name>
+                                <Period>10</Period>
+                            </Event-Prototype>
+                        </Events>
+                        <Data-Read-Access>
+                            <Variable-Access ID="36064379-0acc-4ea0-a4b1-3162591fe187">
+                                <Port-Prototype-Ref PORT-REF-ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" ELEMENT-REF-ID="6c0382d1-b97b-4b50-b8b3-09dfcbfdd8e8"/>
+                            </Variable-Access>
+                        </Data-Read-Access>
+                        <Data-Write-Access>
+                            <Variable-Access ID="9e8a7b30-7420-44cb-94f8-f6c699f916ae">
+                                <Port-Prototype-Ref PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="58817fb2-c7b7-4976-8e6f-e2415f951351"/>
+                            </Variable-Access>
+                        </Data-Write-Access>
+                        <Read-Local-Access>
+                            <Variable-Access ID="2b888812-69b4-45ba-a9ee-a95acd9436f1">
+                                <Local-Prototype-Ref LOCAL-REF-ID="1187f831-46df-452c-a080-a5351fad8bfa"/>
+                            </Variable-Access>
+                        </Read-Local-Access>
+                        <Write-Local-Access>
+                            <Variable-Access ID="052aee91-6a22-48b4-b8e0-89968df83e5e">
+                                <Local-Prototype-Ref LOCAL-REF-ID="817fcfe4-939f-43a0-8f7b-27e8fc90d1f3"/>
+                            </Variable-Access>
+                            <Variable-Access ID="6fb7b72b-8fda-48c7-bd4c-0cd558890179">
+                                <Local-Prototype-Ref LOCAL-REF-ID="2d5e309c-9adc-4dc6-944f-251a24e21f8e"/>
+                            </Variable-Access>
+                        </Write-Local-Access>
+                    </Runnable-Entity>
+                    <Runnable-Entity ID="8d0b81ff-6e21-45ae-98f4-bed859b263cb" NAME="Runnable3">
+                        <Can-Be-Invoked-Concurrently>false</Can-Be-Invoked-Concurrently>
+                        <Symbol>Runnable3</Symbol>
+                        <Events>
+                            <Event-Prototype ID="24b78b2a-d769-4383-b9cb-49b9514d3bd7">
+                                <Event-Type>TimingEvent</Event-Type>
+                                <Event-Name>event3</Event-Name>
+                                <Period>1</Period>
+                            </Event-Prototype>
+                        </Events>
+                        <Data-Write-Access>
+                            <Variable-Access ID="3731e14f-0544-417c-a77a-b51efe6c7231">
+                                <Port-Prototype-Ref PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="82440f61-ea83-4f3c-8115-0b745ba13197"/>
+                            </Variable-Access>
+                            <Variable-Access ID="b7a6ac76-baa7-45c8-a9a9-e636ad6b67fa">
+                                <Port-Prototype-Ref PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="8d9e548d-84d7-4abf-b3cb-011333168ca7"/>
+                            </Variable-Access>
+                        </Data-Write-Access>
+                        <Read-Local-Access>
+                            <Variable-Access ID="32c39ff4-8038-49b3-9504-a56cfa0c1db7">
+                                <Local-Prototype-Ref LOCAL-REF-ID="2d7aff15-bdaf-4981-89c6-f465a8c66acb"/>
+                            </Variable-Access>
+                            <Variable-Access ID="5c5d080a-a179-43bb-9181-583970a54470">
+                                <Local-Prototype-Ref LOCAL-REF-ID="817fcfe4-939f-43a0-8f7b-27e8fc90d1f3"/>
+                            </Variable-Access>
+                        </Read-Local-Access>
+                        <Write-Local-Access>
+                            <Variable-Access ID="a4d4467a-1d1a-453d-93ef-4a008c77b360">
+                                <Local-Prototype-Ref LOCAL-REF-ID="1187f831-46df-452c-a080-a5351fad8bfa"/>
+                            </Variable-Access>
+                        </Write-Local-Access>
+                    </Runnable-Entity>
+                </Runnables>
+                <IRV>
+                    <IRVS>
+                        <Variable-Data-Prototype ID="2d7aff15-bdaf-4981-89c6-f465a8c66acb" NAME="irv1" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Init-Value>
+                                <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                <NUMERICAL-VALUE-SPECIFICATION>
+                                    <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                    <VALUE>0</VALUE>
+                                </NUMERICAL-VALUE-SPECIFICATION>
+                            </Init-Value>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="817fcfe4-939f-43a0-8f7b-27e8fc90d1f3" NAME="irv2" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Init-Value>
+                                <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                <NUMERICAL-VALUE-SPECIFICATION>
+                                    <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                    <VALUE>0</VALUE>
+                                </NUMERICAL-VALUE-SPECIFICATION>
+                            </Init-Value>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="2d5e309c-9adc-4dc6-944f-251a24e21f8e" NAME="irv3" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Init-Value>
+                                <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                <NUMERICAL-VALUE-SPECIFICATION>
+                                    <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                    <VALUE>0</VALUE>
+                                </NUMERICAL-VALUE-SPECIFICATION>
+                            </Init-Value>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="1187f831-46df-452c-a080-a5351fad8bfa" NAME="irv4" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Init-Value>
+                                <Constant-Reference CONSTANT-SPECIFICATION-REF-ID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e"/>
+                                <NUMERICAL-VALUE-SPECIFICATION>
+                                    <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                                    <VALUE>0</VALUE>
+                                </NUMERICAL-VALUE-SPECIFICATION>
+                            </Init-Value>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                    </IRVS>
+                </IRV>
+            </SwcComponent>
+        </AtomicComponents>
+        <Interfaces>
+            <S-R-Interfaces>
+                <Sender-Receiver-Interface ID="8770665f-2f14-4e79-b9e8-b2cb8eb1bb06" NAME="Interface1" IS-SERVICE="false" PACKAGE="/Interfaces">
+                    <Data-Elements>
+                        <Variable-Data-Prototype ID="35318b08-51f8-45e1-8e48-e1094dc343ec" NAME="DE1" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="6c0382d1-b97b-4b50-b8b3-09dfcbfdd8e8" NAME="DE2" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                    </Data-Elements>
+                </Sender-Receiver-Interface>
+                <Sender-Receiver-Interface ID="605c7f55-1717-4236-8e4b-2711419ce0bb" NAME="Interface2" IS-SERVICE="false" PACKAGE="/Interfaces">
+                    <Data-Elements>
+                        <Variable-Data-Prototype ID="799e76b9-f3ca-4ace-91c9-d962fb9b28b5" NAME="DE_1" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="58817fb2-c7b7-4976-8e6f-e2415f951351" NAME="DE_2" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="82440f61-ea83-4f3c-8115-0b745ba13197" NAME="DE_3" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                        <Variable-Data-Prototype ID="8d9e548d-84d7-4abf-b3cb-011333168ca7" NAME="DE_4" DISPLAY-FORMAT="">
+                            <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                            <Sw-AddrMethod>None</Sw-AddrMethod>
+                            <Type-Tref DEST="IMPLEMENTATION-DATA-TYPE">/DataTypes/Double</Type-Tref>
+                        </Variable-Data-Prototype>
+                    </Data-Elements>
+                </Sender-Receiver-Interface>
+                <Sender-Receiver-Interface ID="f37e186c-fa45-4088-a058-148b5f70a2ca" NAME="Interface3" IS-SERVICE="false" PACKAGE="/Interfaces">
+                    <Data-Elements/>
+                </Sender-Receiver-Interface>
+            </S-R-Interfaces>
+            <C-S-Interfaces>
+                <Client-Server-Interface ID="18e59e8e-7336-4533-b065-7afe62f282fa" NAME="csInterface1" IS-SERVICE="false" EXPORTED-XML-FILE="stub/$ModelName_referenced_elements.arxml" PACKAGE="/Interfaces">
+                    <Operations>
+                        <Operation-Prototype ID="2b714bde-115a-45c9-9bae-4852779eebd7" NAME="operation_csInterface1_0">
+                            <Arguments>
+                                <Argument-Prototype ID="41ebe9dd-68d9-4157-a1cf-10fda02f6cc9" NAME="ar1" DISPLAY-FORMAT="">
+                                    <Direction>In</Direction>
+                                    <Sw-Calibration-Access>ReadOnly</Sw-Calibration-Access>
+                                    <Sw-AddrMethod>None</Sw-AddrMethod>
+                                </Argument-Prototype>
+                            </Arguments>
+                        </Operation-Prototype>
+                    </Operations>
+                </Client-Server-Interface>
+            </C-S-Interfaces>
+        </Interfaces>
+        <Methods>
+            <SwAddrMethods>
+                <SwAddrMethod-Prototype ID="ed31719b-7486-4df6-9832-b439ad1ba6b0" NAME="myCODE" SECTION-TYPE="Code" EXPORT-XML-FILE="$ModelName_datatype.arxml" PACKAGE="/DataTypes/SwAddrMethods"/>
+            </SwAddrMethods>
+        </Methods>
+        <XML-Options>
+            <View-And-Edit-Options XML-OPTIONS-SOURCE="Inlined in this model"/>
+            <Packaging-Options EXPORTED-XML-FILE-PACKAGING="Modular"/>
+            <Package-Paths DATATYPE-PACKAGE="/DataTypes" INTERFACE-PACKAGE="/Interfaces"/>
+            <Additional-Packages SWBASETYPE-PACKAGE="/DataTypes/SwBaseTypes" CONSTANT-SPECIFICATION-PACKAGE="/DataTypes/Constants" PYSICAL-DATACONSTRAINT-PACKAGE="/DataTypes/ApplDataTypes/DataConstrs" SYSTEM-CONSTANT-PACAKGE="/DataTypes/SystemConstants" SWADDRESS-METHOD-PACKAGE="/DataTypes/SwAddrMethods" UNIT-PACKAGE="/DataTypes/Units"/>
+            <Additional-Options IMPLEMENTATION-DATATYPE-REFERENCE="Allowed" SWCALIBRATIONACCESS-DEFAULT-VALUE="ReadWrite" COMPUMETHOD-DIRECTION="InternalToPhys" INTERNAL-DATACONSTRAINS-EXPORT="false"/>
+        </XML-Options>
+    </AUTOSAR-Dictionary>
+    <CODE-Mapping ID="d33d2f84-223f-4ee9-b67a-e5f45356002e" AUTOSAR-DICTIONARY-REF-ID="dc62daa6-2692-43c3-a4e1-a8a636f99221" InternalDataPackaging="PrivateStructure">
+        <Functions>
+            <Function-Prototype ID="462a7422-acf1-4f83-a9bd-185144f775ed" RUNNABLE-ENTITY-REF-ID="4990f72a-2f8c-4815-88d9-9c6177de4943">
+                <Source>DataDictionary</Source>
+                <Function-SwAddrMethod>None</Function-SwAddrMethod>
+                <Function-Internal-Data-SwAddrMethod>None</Function-Internal-Data-SwAddrMethod>
+            </Function-Prototype>
+            <Function-Prototype ID="3b064886-b048-451a-b600-43de54954e21" RUNNABLE-ENTITY-REF-ID="a621d902-eb00-4569-94e8-73de910d5a8c">
+                <Source>runnable1_subsystem</Source>
+                <Function-SwAddrMethod>None</Function-SwAddrMethod>
+                <Function-Internal-Data-SwAddrMethod>None</Function-Internal-Data-SwAddrMethod>
+            </Function-Prototype>
+            <Function-Prototype ID="e68b98d8-1b97-4d6f-9e97-53f8ef34881d" RUNNABLE-ENTITY-REF-ID="2cd26f03-1576-4374-98b1-168e061a2674">
+                <Source>runnable3_subsystem</Source>
+                <Function-SwAddrMethod>None</Function-SwAddrMethod>
+                <Function-Internal-Data-SwAddrMethod>None</Function-Internal-Data-SwAddrMethod>
+            </Function-Prototype>
+            <Function-Prototype ID="2e91fb7b-e0a5-41db-89a3-25a0756cdf50" RUNNABLE-ENTITY-REF-ID="8d0b81ff-6e21-45ae-98f4-bed859b263cb">
+                <Source>runnable2_subsystem</Source>
+                <Function-SwAddrMethod>None</Function-SwAddrMethod>
+                <Function-Internal-Data-SwAddrMethod>None</Function-Internal-Data-SwAddrMethod>
+            </Function-Prototype>
+        </Functions>
+        <Inports>
+            <Inport-Prototype ID="bfa4ffde-ed07-4fee-adca-bbb278de0833" RECEIVE-PORT-REF-ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" ELEMENT-REF-ID="35318b08-51f8-45e1-8e48-e1094dc343ec">
+                <Source>RPort_DE1_ErrorStatus</Source>
+                <DataAccessMode>ErrorStatus</DataAccessMode>
+            </Inport-Prototype>
+            <Inport-Prototype ID="c7a4cc6e-f5fb-4158-811b-98ff215077d5" RECEIVE-PORT-REF-ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" ELEMENT-REF-ID="35318b08-51f8-45e1-8e48-e1094dc343ec">
+                <Source>RPORT_DE1</Source>
+                <DataAccessMode>ImplicitReceive</DataAccessMode>
+            </Inport-Prototype>
+            <Inport-Prototype ID="54e7a453-77f6-4471-b6f6-c541a7135308" RECEIVE-PORT-REF-ID="f6ff231c-24c7-4900-b9d5-28acb2cb41f1" ELEMENT-REF-ID="6c0382d1-b97b-4b50-b8b3-09dfcbfdd8e8">
+                <Source>RPort_DE2</Source>
+                <DataAccessMode>ImplicitReceive</DataAccessMode>
+            </Inport-Prototype>
+        </Inports>
+        <Outports>
+            <Outport-Prototype ID="94ebf1da-7d27-4d9b-8012-25c03994abbe" SENDER-PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="799e76b9-f3ca-4ace-91c9-d962fb9b28b5">
+                <Source>PPort_DE1</Source>
+                <DataAccessMode>ImplicitSend</DataAccessMode>
+            </Outport-Prototype>
+            <Outport-Prototype ID="9c3051ca-9383-41dd-92e8-a979182f64fb" SENDER-PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="58817fb2-c7b7-4976-8e6f-e2415f951351">
+                <Source>PPORT_DE2</Source>
+                <DataAccessMode>ImplicitSend</DataAccessMode>
+            </Outport-Prototype>
+            <Outport-Prototype ID="0757be1f-1a12-439a-9741-986fea88b8c9" SENDER-PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="82440f61-ea83-4f3c-8115-0b745ba13197">
+                <Source>PPort_DE3</Source>
+                <DataAccessMode>ImplicitSend</DataAccessMode>
+            </Outport-Prototype>
+            <Outport-Prototype ID="ba76cd6b-d27c-40a3-9ff7-2e1baaa44ec1" SENDER-PORT-REF-ID="58f69d98-84d7-4cec-86ce-4a91fc54119f" ELEMENT-REF-ID="8d9e548d-84d7-4abf-b3cb-011333168ca7">
+                <Source>PPort_DE4</Source>
+                <DataAccessMode>ImplicitSend</DataAccessMode>
+            </Outport-Prototype>
+        </Outports>
+        <Parameters-Mappings>
+            <Model-Parameters>
+                <Model-Parameter-Prototype ID="0dc27fa5-04dc-4b6a-a941-5b94e4432900">
+                    <Source>INC</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Sw-Calibration-Access>ReadWrite</Sw-Calibration-Access>
+                </Model-Parameter-Prototype>
+                <Model-Parameter-Prototype ID="25fcd80a-2abb-4a66-9e79-b2dfcf41060d">
+                    <Source>K</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Sw-Calibration-Access>ReadWrite</Sw-Calibration-Access>
+                </Model-Parameter-Prototype>
+                <Model-Parameter-Prototype ID="14dce8b9-0c37-47a4-8527-ea0fb05d509a">
+                    <Source>LIMIT</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Sw-Calibration-Access>ReadWrite</Sw-Calibration-Access>
+                </Model-Parameter-Prototype>
+                <Model-Parameter-Prototype ID="b2c387df-a379-4f6d-8a09-977eaac2bcc7">
+                    <Source>RESET</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Sw-Calibration-Access>ReadWrite</Sw-Calibration-Access>
+                </Model-Parameter-Prototype>
+            </Model-Parameters>
+        </Parameters-Mappings>
+        <Data-Stores>
+            <Data-Store-Prototype ID="f57b41c7-0a2a-4807-a36e-55ca91e6efb5">
+                <Source>dataStoreMemory</Source>
+                <Mapped-To>Auto</Mapped-To>
+                <Path>Swc_Expfcns</Path>
+                <NeedsNVRAMAccess>true</NeedsNVRAMAccess>
+            </Data-Store-Prototype>
+        </Data-Stores>
+        <Signals-States>
+            <Signals>
+                <Signal-Prototype ID="b565ed04-d1d5-4dd8-a686-5d3d7c18b20b">
+                    <Source>subsystem_EnableSubsystem.y_</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Path>M2.Examples.Swc_Expfcns_Example.RunnableEntity1_subsystem</Path>
+                    <Sw-Calibration-Access>ReadWrite</Sw-Calibration-Access>
+                </Signal-Prototype>
+            </Signals>
+            <States>
+                <State-Prototype ID="75dbaac1-22a4-4df3-99bb-fd2d9bc0747c">
+                    <Source>Delay</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Path>Swc_Expfcns.runnable1_subsystem</Path>
+                </State-Prototype>
+                <State-Prototype ID="80dfb7e5-6e34-43c1-ae07-8d5a9cb7d653">
+                    <Source>Delay</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Path>Swc_Expfcns.runnable3_subsystem</Path>
+                </State-Prototype>
+                <State-Prototype ID="41a73831-590c-4ef9-aaf0-93ea9971b3e8">
+                    <Source>Delay</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Path>Swc_Expfcns.runnable2_subsystem</Path>
+                </State-Prototype>
+                <State-Prototype ID="1ab9f328-b957-422f-b88f-1d1d3e44e0d4">
+                    <Source>discreteTimeIntegrator</Source>
+                    <Mapped-To>Auto</Mapped-To>
+                    <Path>Swc_Expfcns.runnable2_subsystem</Path>
+                </State-Prototype>
+            </States>
+        </Signals-States>
+        <Data-Transfers>
+            <Data-Transfer-Prototype ID="9a56c579-0fd5-41a0-bc63-9ae3e3b0d64e" IRV-REF-ID="2d7aff15-bdaf-4981-89c6-f465a8c66acb">
+                <Source>irv1</Source>
+                <IrvAccessMode>Implicit</IrvAccessMode>
+            </Data-Transfer-Prototype>
+            <Data-Transfer-Prototype ID="63de5ed1-95d8-4cb8-a7ac-1bacc84f61b8" IRV-REF-ID="1187f831-46df-452c-a080-a5351fad8bfa">
+                <Source>irv4</Source>
+                <IrvAccessMode>Implicit</IrvAccessMode>
+            </Data-Transfer-Prototype>
+            <Data-Transfer-Prototype ID="e0396502-66b8-457d-9580-8cf4f695c6c4" IRV-REF-ID="817fcfe4-939f-43a0-8f7b-27e8fc90d1f3">
+                <Source>irv2</Source>
+                <IrvAccessMode>Implicit</IrvAccessMode>
+            </Data-Transfer-Prototype>
+            <Data-Transfer-Prototype ID="e9ac2d83-c486-4520-b1ca-88b5573da86d" IRV-REF-ID="2d5e309c-9adc-4dc6-944f-251a24e21f8e">
+                <Source>irv3</Source>
+                <IrvAccessMode>Implicit</IrvAccessMode>
+            </Data-Transfer-Prototype>
+        </Data-Transfers>
+        <Function-Callers>
+            <Function-Caller-Prototype ID="b3099d67-593f-4a0a-ac2b-cc9bf4a29e32" CLIENT-PORT-REF-ID="3ad0d4b4-a412-4766-bb56-282bfa0e4ba4" OPERATION-REF-ID="2b714bde-115a-45c9-9bae-4852779eebd7">
+                <Source>functionCaller1_1</Source>
+            </Function-Caller-Prototype>
+        </Function-Callers>
+    </CODE-Mapping>
+    <UnModify>
+        <IMPLEMENTATION-DATA-TYPE UUID="46d9e203-015e-4fac-8a9d-ec0b998f9961">
+            <SHORT-NAME>Double</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+                <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/DataTypes/SwBaseTypes/float64</BASE-TYPE-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                </SW-DATA-DEF-PROPS-VARIANTS>
+            </SW-DATA-DEF-PROPS>
+        </IMPLEMENTATION-DATA-TYPE>
+        <SW-BASE-TYPE UUID="41f2a6d8-5d25-4d09-acb9-325f00c20b06">
+            <SHORT-NAME>float64</SHORT-NAME>
+            <CATEGORY>FIXED_LENGTH</CATEGORY>
+            <BASE-TYPE-SIZE>64</BASE-TYPE-SIZE>
+            <BASE-TYPE-ENCODING>IEEE754</BASE-TYPE-ENCODING>
+            <NATIVE-DECLARATION>float64</NATIVE-DECLARATION>
+        </SW-BASE-TYPE>
+        <CONSTANT-SPECIFICATION UUID="34e0d5e9-e53a-57d0-0ddf-6294ff4da42e">
+            <SHORT-NAME>DefaultInitValue_Double</SHORT-NAME>
+            <VALUE-SPEC>
+                <NUMERICAL-VALUE-SPECIFICATION>
+                    <SHORT-LABEL>DefaultInitValue_Double</SHORT-LABEL>
+                    <VALUE>0</VALUE>
+                </NUMERICAL-VALUE-SPECIFICATION>
+            </VALUE-SPEC>
+        </CONSTANT-SPECIFICATION>
+        <CONSTANT-SPECIFICATION UUID="0a7c964c-db7a-529f-b836-1261c80143fd">
+            <SHORT-NAME>DefaultInitValu_036fab392deee624</SHORT-NAME>
+            <VALUE-SPEC>
+                <ARRAY-VALUE-SPECIFICATION>
+                    <SHORT-LABEL>DefaultInitValu_036fab392deee624</SHORT-LABEL>
+                    <ELEMENTS>
+                        <CONSTANT-REFERENCE>
+                            <SHORT-LABEL>DefaultInitValu_d172891e92bde674</SHORT-LABEL>
+                            <CONSTANT-REF DEST="CONSTANT-SPECIFICATION">/pkg/dt/Ground/DefaultInitValue_Double</CONSTANT-REF>
+                        </CONSTANT-REFERENCE>
+                        <CONSTANT-REFERENCE>
+                            <SHORT-LABEL>DefaultInitValu_2d898f9704c2f030</SHORT-LABEL>
+                            <CONSTANT-REF DEST="CONSTANT-SPECIFICATION">/pkg/dt/Ground/DefaultInitValue_Double</CONSTANT-REF>
+                        </CONSTANT-REFERENCE>
+                    </ELEMENTS>
+                </ARRAY-VALUE-SPECIFICATION>
+            </VALUE-SPEC>
+        </CONSTANT-SPECIFICATION>
+    </UnModify>
+</AUTOSAR>

@@ -1,0 +1,81 @@
+using JuliaAutosarFunctions
+using Statistics
+
+function benchmark_api(name, f; runs=3)
+    times = Float64[]
+
+    result = nothing
+
+    for i in 1:runs
+        local t
+
+        t = @elapsed begin
+            result = f()
+        end
+
+        push!(times, t)
+
+        println("$name Run $i : $(round(t, digits=6)) s")
+    end
+
+    avg_time = mean(times)
+
+    println("$name Avg Time = $(round(avg_time, digits=6)) s\n")
+
+    return result, avg_time
+end
+
+
+model = "autosar_swc_throttle_sensor"
+
+
+cd("C:\\Users\\ASUS\\Documents\\MWORKS")
+ar=arxml.importer("I:\\autosar_swc_throttle_sensor.arxml")
+
+total_time = 0.0
+
+_, t1 = benchmark_api(
+    "createComponentAsModel",
+    () -> createComponentAsModel(ar,"test_autosar_swc_throttle_sensor")
+)
+
+total_time += t1
+
+arProps=autosar.api.getAUTOSARProperties(model)
+cd("C:\\Users\\ASUS\\Desktop\\test\\0625_2\\M2\\Examples\\autosar_compositon")
+_, t2 = benchmark_api(
+    "createEnumeration",
+    () -> createEnumeration(arProps,"myEnum","/AUTOSAR_PlatformTypes/ApplicationDataTypes/MyAppType")
+)
+
+total_time += t2
+
+_, t3 = benchmark_api(
+    "createNumericType",
+    () -> createNumericType(arProps,"myDataType","/AUTOSAR_PlatformTypes/ImplementationDataTypes/uint32")
+)
+
+total_time += t3
+
+_, t4 = benchmark_api(
+    "updateModel",
+    () -> updateModel(ar,model)
+)
+total_time += t4
+
+_, t5 = benchmark_api(
+    "validateModel",
+    () -> autosar.api.validateModel(model)
+)
+total_time += t5
+
+
+
+
+
+
+
+avg_time=total_time/5
+
+
+println("Avg Time for api_modelica = $(round(avg_time, digits=6)) s")

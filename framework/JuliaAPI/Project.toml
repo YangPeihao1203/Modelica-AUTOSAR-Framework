@@ -1,0 +1,8 @@
+name = "JuliaAutosarFunctions"
+uuid = "91b5e226-ca0c-4d1b-a7a4-5a7f4abda332"
+authors = ["wumbuk <15166675416@163.com>"]
+version = "0.1.0"
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+PyCall = "438e738f-606a-5dbb-bf0a-cddfbfd45ab0"
